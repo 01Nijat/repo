@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\C#\property iearxia\bin\Debug\net7.0\property iearxia.exe
+C:\Users\User\source\repos\C#\property iearxia\bin\Debug\net7.0\property iearxia.deps.json
+C:\Users\User\source\repos\C#\property iearxia\bin\Debug\net7.0\property iearxia.runtimeconfig.json
+C:\Users\User\source\repos\C#\property iearxia\bin\Debug\net7.0\property iearxia.dll
+C:\Users\User\source\repos\C#\property iearxia\bin\Debug\net7.0\property iearxia.pdb
+C:\Users\User\source\repos\C#\property iearxia\obj\Debug\net7.0\property iearxia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\C#\property iearxia\obj\Debug\net7.0\property iearxia.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\C#\property iearxia\obj\Debug\net7.0\property iearxia.AssemblyInfo.cs
+C:\Users\User\source\repos\C#\property iearxia\obj\Debug\net7.0\property iearxia.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\C#\property iearxia\obj\Debug\net7.0\property iearxia.dll
+C:\Users\User\source\repos\C#\property iearxia\obj\Debug\net7.0\refint\property iearxia.dll
+C:\Users\User\source\repos\C#\property iearxia\obj\Debug\net7.0\property iearxia.pdb
+C:\Users\User\source\repos\C#\property iearxia\obj\Debug\net7.0\property iearxia.genruntimeconfig.cache
+C:\Users\User\source\repos\C#\property iearxia\obj\Debug\net7.0\ref\property iearxia.dll

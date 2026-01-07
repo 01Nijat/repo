@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\C#\StructStatic\bin\Debug\net7.0\StructStatic.exe
+C:\Users\User\source\repos\C#\StructStatic\bin\Debug\net7.0\StructStatic.deps.json
+C:\Users\User\source\repos\C#\StructStatic\bin\Debug\net7.0\StructStatic.runtimeconfig.json
+C:\Users\User\source\repos\C#\StructStatic\bin\Debug\net7.0\StructStatic.dll
+C:\Users\User\source\repos\C#\StructStatic\bin\Debug\net7.0\StructStatic.pdb
+C:\Users\User\source\repos\C#\StructStatic\obj\Debug\net7.0\StructStatic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\C#\StructStatic\obj\Debug\net7.0\StructStatic.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\C#\StructStatic\obj\Debug\net7.0\StructStatic.AssemblyInfo.cs
+C:\Users\User\source\repos\C#\StructStatic\obj\Debug\net7.0\StructStatic.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\C#\StructStatic\obj\Debug\net7.0\StructStatic.dll
+C:\Users\User\source\repos\C#\StructStatic\obj\Debug\net7.0\refint\StructStatic.dll
+C:\Users\User\source\repos\C#\StructStatic\obj\Debug\net7.0\StructStatic.pdb
+C:\Users\User\source\repos\C#\StructStatic\obj\Debug\net7.0\StructStatic.genruntimeconfig.cache
+C:\Users\User\source\repos\C#\StructStatic\obj\Debug\net7.0\ref\StructStatic.dll

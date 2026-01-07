@@ -1,0 +1,11 @@
+C:\Users\User\source\repos\C#\weapon\bin\Debug\net7.0\weapon.deps.json
+C:\Users\User\source\repos\C#\weapon\bin\Debug\net7.0\weapon.dll
+C:\Users\User\source\repos\C#\weapon\bin\Debug\net7.0\weapon.pdb
+C:\Users\User\source\repos\C#\weapon\obj\Debug\net7.0\weapon.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\C#\weapon\obj\Debug\net7.0\weapon.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\C#\weapon\obj\Debug\net7.0\weapon.AssemblyInfo.cs
+C:\Users\User\source\repos\C#\weapon\obj\Debug\net7.0\weapon.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\C#\weapon\obj\Debug\net7.0\weapon.dll
+C:\Users\User\source\repos\C#\weapon\obj\Debug\net7.0\refint\weapon.dll
+C:\Users\User\source\repos\C#\weapon\obj\Debug\net7.0\weapon.pdb
+C:\Users\User\source\repos\C#\weapon\obj\Debug\net7.0\ref\weapon.dll

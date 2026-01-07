@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\C#\Weapons\bin\Debug\net7.0\Weapons.exe
+C:\Users\User\source\repos\C#\Weapons\bin\Debug\net7.0\Weapons.deps.json
+C:\Users\User\source\repos\C#\Weapons\bin\Debug\net7.0\Weapons.runtimeconfig.json
+C:\Users\User\source\repos\C#\Weapons\bin\Debug\net7.0\Weapons.dll
+C:\Users\User\source\repos\C#\Weapons\bin\Debug\net7.0\Weapons.pdb
+C:\Users\User\source\repos\C#\Weapons\obj\Debug\net7.0\Weapons.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\C#\Weapons\obj\Debug\net7.0\Weapons.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\C#\Weapons\obj\Debug\net7.0\Weapons.AssemblyInfo.cs
+C:\Users\User\source\repos\C#\Weapons\obj\Debug\net7.0\Weapons.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\C#\Weapons\obj\Debug\net7.0\Weapons.dll
+C:\Users\User\source\repos\C#\Weapons\obj\Debug\net7.0\refint\Weapons.dll
+C:\Users\User\source\repos\C#\Weapons\obj\Debug\net7.0\Weapons.pdb
+C:\Users\User\source\repos\C#\Weapons\obj\Debug\net7.0\Weapons.genruntimeconfig.cache
+C:\Users\User\source\repos\C#\Weapons\obj\Debug\net7.0\ref\Weapons.dll

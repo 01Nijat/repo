@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\C#\Operator_Overloading\bin\Debug\net7.0\Operator_Overloading.exe
+C:\Users\User\source\repos\C#\Operator_Overloading\bin\Debug\net7.0\Operator_Overloading.deps.json
+C:\Users\User\source\repos\C#\Operator_Overloading\bin\Debug\net7.0\Operator_Overloading.runtimeconfig.json
+C:\Users\User\source\repos\C#\Operator_Overloading\bin\Debug\net7.0\Operator_Overloading.dll
+C:\Users\User\source\repos\C#\Operator_Overloading\bin\Debug\net7.0\Operator_Overloading.pdb
+C:\Users\User\source\repos\C#\Operator_Overloading\obj\Debug\net7.0\Operator_Overloading.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\C#\Operator_Overloading\obj\Debug\net7.0\Operator_Overloading.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\C#\Operator_Overloading\obj\Debug\net7.0\Operator_Overloading.AssemblyInfo.cs
+C:\Users\User\source\repos\C#\Operator_Overloading\obj\Debug\net7.0\Operator_Overloading.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\C#\Operator_Overloading\obj\Debug\net7.0\Operator_Overloading.dll
+C:\Users\User\source\repos\C#\Operator_Overloading\obj\Debug\net7.0\refint\Operator_Overloading.dll
+C:\Users\User\source\repos\C#\Operator_Overloading\obj\Debug\net7.0\Operator_Overloading.pdb
+C:\Users\User\source\repos\C#\Operator_Overloading\obj\Debug\net7.0\Operator_Overloading.genruntimeconfig.cache
+C:\Users\User\source\repos\C#\Operator_Overloading\obj\Debug\net7.0\ref\Operator_Overloading.dll

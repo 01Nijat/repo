@@ -1,0 +1,21 @@
+C:\Users\User\source\repos\C#\Class Constructor Inheritance\bin\Debug\net6.0\Class Constructor Inheritance.exe
+C:\Users\User\source\repos\C#\Class Constructor Inheritance\bin\Debug\net6.0\Class Constructor Inheritance.deps.json
+C:\Users\User\source\repos\C#\Class Constructor Inheritance\bin\Debug\net6.0\Class Constructor Inheritance.runtimeconfig.json
+C:\Users\User\source\repos\C#\Class Constructor Inheritance\bin\Debug\net6.0\Class Constructor Inheritance.dll
+C:\Users\User\source\repos\C#\Class Constructor Inheritance\bin\Debug\net6.0\Class Constructor Inheritance.pdb
+C:\Users\User\source\repos\C#\Class Constructor Inheritance\obj\Debug\net6.0\Class Constructor Inheritance.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\C#\Class Constructor Inheritance\obj\Debug\net6.0\Class Constructor Inheritance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\C#\Class Constructor Inheritance\obj\Debug\net6.0\Class Constructor Inheritance.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\C#\Class Constructor Inheritance\obj\Debug\net6.0\Class Constructor Inheritance.AssemblyInfo.cs
+C:\Users\User\source\repos\C#\Class Constructor Inheritance\obj\Debug\net6.0\Class Constructor Inheritance.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\C#\Class Constructor Inheritance\obj\Debug\net6.0\Class Constructor Inheritance.dll
+C:\Users\User\source\repos\C#\Class Constructor Inheritance\obj\Debug\net6.0\refint\Class Constructor Inheritance.dll
+C:\Users\User\source\repos\C#\Class Constructor Inheritance\obj\Debug\net6.0\Class Constructor Inheritance.pdb
+C:\Users\User\source\repos\C#\Class Constructor Inheritance\obj\Debug\net6.0\Class Constructor Inheritance.genruntimeconfig.cache
+C:\Users\User\source\repos\C#\Class Constructor Inheritance\obj\Debug\net6.0\ref\Class Constructor Inheritance.dll
+C:\Users\User\source\repos\C#\Class Constructor Inheritance\bin\Debug\net6.0\Factorial.deps.json
+C:\Users\User\source\repos\C#\Class Constructor Inheritance\bin\Debug\net6.0\Factorial.runtimeconfig.json
+C:\Users\User\source\repos\C#\Class Constructor Inheritance\bin\Debug\net6.0\Factorial.exe
+C:\Users\User\source\repos\C#\Class Constructor Inheritance\bin\Debug\net6.0\Factorial.dll
+C:\Users\User\source\repos\C#\Class Constructor Inheritance\bin\Debug\net6.0\Factorial.pdb
+C:\Users\User\source\repos\C#\Class Constructor Inheritance\obj\Debug\net6.0\Class Co.E77AC5C1.Up2Date

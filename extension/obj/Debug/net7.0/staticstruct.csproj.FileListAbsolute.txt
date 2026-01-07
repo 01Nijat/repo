@@ -1,0 +1,11 @@
+C:\Users\User\source\repos\C#\extension\bin\Debug\net7.0\staticstruct.deps.json
+C:\Users\User\source\repos\C#\extension\bin\Debug\net7.0\staticstruct.dll
+C:\Users\User\source\repos\C#\extension\bin\Debug\net7.0\staticstruct.pdb
+C:\Users\User\source\repos\C#\extension\obj\Debug\net7.0\staticstruct.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\C#\extension\obj\Debug\net7.0\staticstruct.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\C#\extension\obj\Debug\net7.0\staticstruct.AssemblyInfo.cs
+C:\Users\User\source\repos\C#\extension\obj\Debug\net7.0\staticstruct.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\C#\extension\obj\Debug\net7.0\staticstruct.dll
+C:\Users\User\source\repos\C#\extension\obj\Debug\net7.0\refint\staticstruct.dll
+C:\Users\User\source\repos\C#\extension\obj\Debug\net7.0\staticstruct.pdb
+C:\Users\User\source\repos\C#\extension\obj\Debug\net7.0\ref\staticstruct.dll
